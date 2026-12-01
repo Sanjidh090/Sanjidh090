@@ -47,7 +47,7 @@ My current obsession: **Bangla ASR**. 300 million speakers, chronically underser
 `ICML 2026 Workshop` `Muslims in ML` `2nd prize KUET University Day`  
 Replacing an English byte-level tokenizer with BanglaBERT's WordPiece cuts decoding length by 85.8% and eliminates autoregressive collapse.
 
-🏆 **[Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech](https://neurips.cc/virtual/2026/181064)**  
+🏆 **[Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech](https://neurips.cc/virtual/2026/loc/sydney/181064)**  
 `NeurIPS 2026 Competition Track` `Talk · non-archival`  
 Led team KMinds at the Speech Accessibility Project Challenge 2 — real-time dysarthric ASR on a CPU.
 
